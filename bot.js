@@ -7,6 +7,9 @@ const INSTRUMENTS = {
 'FUTSILVM1226': 0.2, // S1Z6 серебро мини декабрь
 'FBRM06270000': 0.3, // BMM7 нефть мини июль
 
+'FSMLT0327000': 1, //SSH7
+'FWUSH0327000': 1, //WUH7
+
 'FSMLT0926000': 1, //SSU6
 'FSMLT1226000': 1, //SSZ6
 'FWUSH0926000': 1, //WUU6
